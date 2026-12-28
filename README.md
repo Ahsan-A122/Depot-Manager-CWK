@@ -111,4 +111,38 @@ Where:
 
 The application follows a three-tier architecture:
 
-- **Model:** Man
+- **Model:** Manages parcel and customer data, collection fees and business logic.
+- **View:** Provides the graphical user interface using Java Swing.
+- **Controller:** Coordinates communication between the model and view.
+
+The following design patterns are implemented:
+
+- **Singleton:** The `Log` class ensures a single shared logging instance throughout the application.
+- **Model-View-Controller (MVC):** Separates application data, business logic and presentation.
+- **Observer:** `DepotController.DepotListener` notifies registered views whenever depot data changes.
+
+## Testing
+
+The project includes a JUnit 5 test suite covering the model, controller and utility packages.
+
+To run all tests:
+
+- **IntelliJ IDEA:** Run the `All Tests` configuration.
+- **Eclipse:** Right-click the `test` folder and select `Run As → JUnit Test`.
+
+The tests verify class behaviour, data validation, parcel processing, fee calculations and file-handling functionality.
+
+## Output Files
+
+When the application completes its end-of-day process, it generates:
+
+- `end_of_day_report.txt` – Summary of collected and uncollected parcels, collection fees and daily totals.
+- `depot_log.txt` – Record of significant depot activities and events.
+
+---
+
+**Project:** Parcel Depot Manager  
+**Language:** Java  
+**Architecture:** Three-Tier Architecture (MVC)  
+**GUI:** Java Swing  
+**Testing:** JUnit 5
