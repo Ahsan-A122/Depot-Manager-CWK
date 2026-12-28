@@ -4,7 +4,7 @@
 3,Sue Jones,X59
 4,Tim Baker,C45
 5,Brian Hunter,C105
-6,Aisha Patel,C112
+
 7,David Okafor,X210
 8,Emma Wilson,C88
 9,Liam O'Connor,X73
