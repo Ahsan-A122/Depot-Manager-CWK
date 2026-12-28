@@ -3,7 +3,7 @@ package app;
 import controller.DepotController;
 import java.io.IOException;
 import javax.swing.SwingUtilities;
-import model.CustomerQueue;
+import model.;
 import model.InvalidParcelDataException;
 import model.ParcelMap;
 import model.Worker;
