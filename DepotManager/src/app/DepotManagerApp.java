@@ -29,9 +29,9 @@ public class DepotManagerApp {
         } catch (IOException | InvalidParcelDataException | IllegalArgumentException e) {
             System.err.println("Warning: could not load parcels: " + e.getMessage());
         }
-        try {
+        try   {
             controller.loadCustomersFromFile("data/customers.txt");
-        } catch (IOException | IllegalArgumentException e) {
+        }   catch (IOException | IllegalArgumentException e) {
             System.err.println("Warning: could not load customers: " + e.getMessage());
         }
         SwingUtilities.invokeLater(new Runnable() {
