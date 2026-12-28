@@ -1,4 +1,4 @@
-# Parcel Depot Manager
+# Parcel Depot Manager Course-Work
 
 A Java Swing desktop application that simulates a parcel depot management system. The application allows depot staff to manage parcels, process customer collections, maintain a customer queue and generate end-of-day reports.
 
