@@ -1,7 +1,7 @@
 package model;
 
 /**
- * Thrown when a Parcel is constructed with invalid data (bad ID format,
+ * Thrown when a Parcel is constructed with invalid data (bad ID forma
  * non-positive dimensions/weight, or a negative number of days in depot).
  */
 public class InvalidParcelDataException extends Exception {
